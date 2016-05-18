@@ -3,11 +3,11 @@ This pages is intended to enable a quick and easy introduction for new OpenCDT d
 Just follow these steps and get startet:
 
 #### Prerequisites:
-1. Download and install the latest Java Development Kit at http://www.oracle.com/technetwork/java/javase/downloads/index.html
+1. **Java Development Kit**: Download and install the latest Java Development Kit at http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-2. Download and install Git (https://git-scm.com/) and a Git-client of your choice (e.g. TortoiseGIT: https://tortoisegit.org/).
+2. **Git:** Download and install Git (https://git-scm.com/) and a Git-client of your choice (e.g. TortoiseGIT: https://tortoisegit.org/).
 
-3. Download the latest Eclipse Modeling tools at https://www.eclipse.org/downloads/ and save it at a path of your choice, e.g. _C:\Users\your.username\Eclipse_
+3. **Eclipse:** Download the latest Eclipse Modeling tools at https://www.eclipse.org/downloads/ and save it at a path of your choice, e.g. _C:\Users\your.username\Eclipse_
 
 #### OpenCDT:
 1. **Get the OpenCDT source code:** Clone the master-branch with your Git-client from https://github.com/BauhausLuftfahrt/OpenCDT.git to a local path of your choice, e.g. _C:\Users\your.username\GIT\OpenCDT_
