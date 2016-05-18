@@ -3,7 +3,8 @@ This pages is intended to enable a quick and easy introduction for new OpenCDT d
 Just follow these steps and get startet:
 
 #### Prerequisites:
-1. **Java Development Kit**: Download and install the latest Java Development Kit at http://www.oracle.com/technetwork/java/javase/downloads/index.html
+1. **Java Development Kit**: Download and install the latest Java Development Kit at  
+http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 2. **Git:** Download and install Git (https://git-scm.com/) and a Git-client of your choice (e.g. TortoiseGIT: https://tortoisegit.org/).
 
