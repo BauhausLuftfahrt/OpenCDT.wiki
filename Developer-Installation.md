@@ -12,7 +12,7 @@ Just follow these steps and get startet:
 #### OpenCDT:
 1. **Get the OpenCDT source code:** Clone the master-branch with your Git-client from https://github.com/BauhausLuftfahrt/OpenCDT.git to a local path of your choice, e.g. _C:\Users\your.username\GIT\OpenCDT_
 
-2. **Starting Eclipse:** Start Eclipse, choose a workspace location (e.g. __C:\Users\your.username\Workspace_) and switch to the java perspective.
+2. **Starting Eclipse:** Start Eclipse, choose a workspace location (e.g. _C:\Users\your.username\Workspace_) and switch to the java perspective.
 
 3. **Importing the OpenCDT projects:** Click on _File_ -> _Import..._, choose _General_ -> _Existing Projects into Workspace_ and click next. Click on _Browse..._ and navigate to the path of your local OpenCDT repository. Now all OpenCDT projects should be listed. Select all projects except _net.bhl.cdt.common_ and _pictures_ and click on _Finish_.
 
