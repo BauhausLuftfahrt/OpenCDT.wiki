@@ -7,11 +7,15 @@ Just follow these steps and get startet:
 
 2. Download and install Git (https://git-scm.com/) and a Git-client of your choice (e.g. TortoiseGIT: https://tortoisegit.org/).
 
-3. Download the latest Eclipse Modeling tools at https://www.eclipse.org/downloads/ and save it at a path of your choice.
+3. Download the latest Eclipse Modeling tools at https://www.eclipse.org/downloads/ and save it at a path of your choice, e.g. _C:\Users\your.username\Eclipse_
 
-#### OpenCDT:
-1. Clone the master-branch with your Git-client from https://github.com/BauhausLuftfahrt/OpenCDT.git to a local path of your choice.
+### OpenCDT:
+1. Clone the master-branch with your Git-client from https://github.com/BauhausLuftfahrt/OpenCDT.git to a local path of your choice, e.g. _C:\Users\your.username\GIT\OpenCDT_
 
-2. Start Eclipse and switch to the java perspective.
+2. Start Eclipse, choose a workspace location (e.g. __C:\Users\your.username\Workspace_) and switch to the java perspective.
 
-3. Click on File -> Import..., choose General -> Existing Projects into Workspace and click next.
+3. Click on _File_ -> _Import..._, choose _General_ -> _Existing Projects into Workspace_ and click next. Click on _Browse..._ and navigate to the path of your local OpenCDT repository. Now all OpenCDT projects should be listed.
+
+4. Select all projects except _net.bhl.cdt.common_ and _pictures_ and click on _Finish_.
+
+5. Setting the OpenCDT Target-Platform: Open the preferences dialog (_Window_ -> _Preferences_) and type in the the filter text _target platform_. In the _Target definitions_ list, select the _OpenCDT Target Platform_ and click on _Apply_. The required packages for OpenCDT are downloaded now (this can take a while, time for coffee!).
