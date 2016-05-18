@@ -1,5 +1,3 @@
-This pages is intended to enable a quick and easy introduction for new OpenCDT developers!
-
 Just follow these steps and get startet:
 
 #### Prerequisites:
